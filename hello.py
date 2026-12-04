@@ -13,3 +13,4 @@ if __name__ == "__main__":
 
 def shout(name):
     return greet(name).upper()
+IMPORTANT = "do not lose me"
