@@ -1,5 +1,5 @@
 def greet(name):
-    return f"Hello there, {name}! Welcome."
+    return f"Hi there, {name}! Welcome."
 
 
 def farewell(name):
